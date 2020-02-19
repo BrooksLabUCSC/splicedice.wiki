@@ -1,0 +1,22 @@
+Welcome to the mesa wiki!
+
+constructMESA.py
+- understand min/max_length junctions
+- min_samp_threshold 0.1/0.01
+- runCMD unncessary
+- benchmarking
+- testing
+- finish filterJunctions correct arm
+quantMESA.py
+- fix drimOut usuage
+- unused classes Junction and Sample
+- psutil dependency usage
+- runCMD2 clusterQuant
+- Why do you need to know what order you seen the junctions in 
+- Can just use enumerate @ 170
+- Add information about the bed file format from SJ
+- filter out introns before they are used to avoid nans
+https://github.com/bsaintjo/mesa/blob/c7ff36dc19d3836a9bc681fcfd855431c1c287c1/quantMESA.py#L119
+- redo how nans are created
+https://github.com/bsaintjo/mesa/blob/c7ff36dc19d3836a9bc681fcfd855431c1c287c1/quantMESA.py#L191
+set default thresholds or keep everything and avoid filtering until later
