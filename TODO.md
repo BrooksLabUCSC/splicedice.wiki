@@ -1,5 +1,9 @@
 Welcome to the mesa wiki!
 
+General
+- make wrapper script/cmdline so its easier to use
+- switch to argparser in __main__ instead of defining in each file
+
 star_junc_to_bed.py
 - strand will never equal 0 because it gets converted to a string before it is used
 
