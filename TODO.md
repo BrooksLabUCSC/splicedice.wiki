@@ -1,5 +1,8 @@
 Welcome to the mesa wiki!
 
+star_junc_to_bed.py
+- strand will never equal 0 because it gets converted to a string before it is used
+
 constructMESA.py
 - understand min/max_length junctions
 - min_samp_threshold 0.1/0.01
