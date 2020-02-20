@@ -24,3 +24,5 @@ https://github.com/bsaintjo/mesa/blob/c7ff36dc19d3836a9bc681fcfd855431c1c287c1/q
 - redo how nans are created
 https://github.com/bsaintjo/mesa/blob/c7ff36dc19d3836a9bc681fcfd855431c1c287c1/quantMESA.py#L191
 set default thresholds or keep everything and avoid filtering until later
+clusterMESA.py
+- what does SHC do, should it be deleted
