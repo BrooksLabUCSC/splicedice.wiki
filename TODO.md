@@ -1,5 +1,8 @@
 Welcome to the mesa wiki!
 
+Documentation
+- Add documentation for findOutliers.py
+
 General
 - make wrapper script/cmdline so its easier to use
 - switch to argparser in __main__ instead of defining in each file
